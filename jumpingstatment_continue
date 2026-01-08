@@ -1,0 +1,19 @@
+//jumpingstatment_continue 
+//it will skip the number which is mentioned
+
+for (i=1;i<=10;i++)
+{
+    if(i==5)
+        continue;
+    console.log(i)
+}
+
+
+// to skip multiple number via jumpingstatment_continue
+
+for (j=1;j<=10;j++)
+{
+    if(j==5||j==7||j==9)
+        continue;
+    console.log(j)
+}

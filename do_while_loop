@@ -1,0 +1,32 @@
+//do while loop demo
+//print 1 to 10
+let i=1;
+do
+{
+    console.log(i);
+    i++;
+}
+while(i<=10);
+
+
+//print odd number
+
+let j=1;
+
+do
+{
+    console.log(j);
+    j+=2;
+}
+while(j<10);
+
+
+//print numbers in decensding order
+let k=20;
+
+do
+{
+    console.log(k)
+    k--;
+}
+while(k>0);

@@ -1,0 +1,32 @@
+<html>
+
+<head>
+
+</head>
+    <body>
+        <button id="my button">click me</button>
+
+        <p id="mydate"></p>
+        <input type="text">
+
+        <p id="demo1">this is my static text message</p>
+        <p id="demo2">hello</p>
+
+    </body>
+<script>
+  document.getElementById("demo1").innerHTML="this is dynamic text message"
+  document.getElementById("demo2").innerHTML="Hello javascript"
+
+  document.getElementById("my button").onclick=displayDate;
+
+//write function
+function displayDate()
+
+{
+  document.getElementById("mydate").innerHTML=Date();
+
+}
+
+</script>
+
+</html>

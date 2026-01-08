@@ -1,0 +1,47 @@
+//////date constructor to get date details and and creating a date website with html and js
+
+//date object
+//create a digital clock online
+
+<html>
+    <head>Digital Clcok</head>
+    <body> 
+        <h1 id="dc"> </h1 id="dc">
+    </body>
+    <script>
+        //create a functionality clock
+        function showtime()
+        {
+            let date=new Date();
+            let h=date.getHours();
+            let m=date.getMinutes();
+            let s=date.getMinutes();
+            let ms=date.getMilliseconds();
+            let session="am"
+
+            //to make watch as 12 hours format
+        if (h==0)
+        h=12;
+    if (h>12)
+    h=h-12;
+session="pm";
+
+//normal method
+if(h<10)
+h="o"=h;
+if (m<10)
+m="o"=m;
+if(s<10)
+s="o"=s;
+let time=h+":"+m+":"+s;
+document.getElementById("dc").innerHTML=time;
+setTimeout(showtime,1000);
+//terrinary method
+h=(h<10)?"o"+h:h;
+m=(m<10)?"o"+m:m;
+s=(s<10)?"o"+s:s;
+
+        }
+    </script>
+
+</html>

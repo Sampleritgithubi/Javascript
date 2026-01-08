@@ -1,0 +1,30 @@
+/*Function
+
+Js function is block of statments which will perform a specific task
+A javascript function is excuted when something invokes it 
+
+function name(part,par2,par3)
+{
+statement to be executed
+} 
+
+
+note
+1) You can reuse code:define the code once and use it many times
+2) You can use same code with different arugments to produce different results
+
+function invocation(Calling it)
+1) When an event occurs(When user click on a button)
+2) when it is invoked called from js code
+3) Automatically invoked
+*/
+ //Demo-1
+ function add(a,b)
+ {
+    console.log(a+b)
+ }
+
+ //call the function
+ //It has 2 arguments then we should add the argument
+ add(100,200);
+ 

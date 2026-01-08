@@ -1,0 +1,11 @@
+ 
+ 
+ //demo-3
+ //function will not take any argument
+ function greeting()
+ {
+    console.log("Good morning..")  //print the value
+ }
+
+ // call the function
+ greeting();

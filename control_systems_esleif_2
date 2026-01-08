@@ -1,0 +1,21 @@
+//multiple condtion
+
+let a=20;
+let b=30;
+let c=40;
+
+if(a>b && a>c)
+{
+    console.log("a is biggest number")
+}
+else if(b>c && b>a)
+{
+    console.log("b is biggest number")
+}
+else
+{
+    console.log("c is biggest number")
+}
+
+
+//Multiple condtion which day based on number

@@ -1,0 +1,30 @@
+
+
+///check numbers of elements in an array
+//using keyword length
+let fruits=["apple","banana","pineapple","jackfruit"]
+
+console.log(fruits.length);  //o/p- 4
+
+//read fruits using loops
+//we we check uing normal loop
+//for loop
+
+for(i=0;i<=fruits.length-1;i++)
+    //or
+//for(i=0;i<=4;i++)
+{
+    console.log(i);
+}
+
+
+//print using for of loop
+
+for (ele of fruits)
+{
+    console.log(ele)
+}
+
+//check weather it is loop or not using "typeoff" keyword
+//this will give object because arrays is defined object in javascript
+console.log(typeof fruits);  //o/p- obj

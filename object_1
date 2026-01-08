@@ -1,0 +1,84 @@
+   
+   ///javascript objects,properties and method
+   /*
+   object
+   car= is considered as object
+   
+   properties
+   car.name=fiat
+   car.model=500
+   car.weight=56kg
+   car.color=white
+
+
+   -------
+   method
+   car.start()
+   car.drive()
+   car.brake()
+   car.stop()
+
+   */
+  //All cars have same properties but property value is differs from car to car
+  //all cars have same method but the methods are performed at different times
+
+
+  //dem01
+
+  let person=
+  {
+    firstname:"john",
+    lastname:"kenedy",
+    age:"50",
+    weight:"60"
+  }
+
+  //ways object properties
+  console.log(person["firstname"])
+
+  //or////
+  console.log(person.age)
+
+
+  //add new property to the existing object
+  person["height"]=5.6;
+
+  ///or//
+  person.fat=564;
+
+  console.log(person["height"]);
+
+
+
+  //update existing property from the object
+  person["weight"]=75;
+
+  ///or///
+  person.height=6.0;
+
+  console.log(person["weight"]);
+
+
+  //remove the property from the object
+  delete person["fat"];
+
+  console.log(person["fat"]);
+
+
+//In loop is specialised for object 
+//to read all the object properties
+
+console.log("loop-----------------------");
+
+for (let x in person)
+{
+
+  console.log(x) //to print only property
+
+console.log(person[x]); //to print only values
+
+console.log(x+"    "+person[x]); // to print to property and value
+
+}
+
+

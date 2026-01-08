@@ -1,0 +1,51 @@
+  <!--Calculator demo for addition,subtraction,multiplication-->
+
+  <html>
+<head>calculator</head>
+<body>
+    <input id="val1"/>
+    <input id="val2"/>
+<br>
+<br>
+
+<button id="addbtn">Add</button>
+<button id="<subbtn>">Sub</button>
+<button id="<mulbtn">Mul</button>
+<p id="result">         </p>
+
+
+</body>
+
+<!--Creaating js functions for addition subtraction multiplcation-->
+<script>
+    document.getElementById("addbtn").onclick=add2nos;
+    document.getElementById("subbtn").onclick=sub2nos;
+    document.getElementById("mulbtn").onclick=mul2nos;
+
+function add2nos ()
+    {
+        let a=document.getElementById("val1").value;
+        let b=document.getElementById("val2").value;
+        let res=parseInt(a)+parseInt(b);
+        document.getElementById("result").innerHTML=res;
+    }
+
+function sub2nos ()
+    {
+
+        let a=document.getElementById("val1").value;
+        let b=document.getElementById("val2").value;
+        let res=parseInt(a)-parseInt(b);
+        document.getElementById("result").innerHTML=res;
+}
+  
+function mul2nos ()
+        {
+        let a=document.getElementById("val1").value;
+        let b=document.getElementById("val2").value;
+        let res=parseInt(a)*parseInt(b);
+        document.getElementById("result").innerHTML=res;
+        }
+    
+</script>
+</html>

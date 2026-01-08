@@ -1,0 +1,10 @@
+//jumpingstatment_break
+//demo
+
+for (i=1;i<=10;i++)
+{
+    //if statment to exit the loop
+    if(i==5)
+        break;
+ console.log(i)   
+}

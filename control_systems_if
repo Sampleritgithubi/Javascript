@@ -1,0 +1,22 @@
+//control statements
+
+/* There are 3 major types of control statments
+1) Conditional statments
+2) Looping statements
+3) Jumping statments
+*/
+
+/* Conditions statements
+1) if 
+2) else if
+3)switch case*/
+
+
+//if stament demo (Eligible for vote)
+let person_age=20;
+
+if (person_age>=18)
+{
+    console.log("eligible for vote")
+}
+console.log("program exited..")

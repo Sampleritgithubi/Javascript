@@ -1,0 +1,27 @@
+// else if demo
+
+let person_age=17
+
+if (person_age>=18)
+{
+    console.log("Elible for vote");
+}
+else
+{
+    console.log("not eligible for vote");
+}
+
+
+
+//program 2 for even and odd numbers
+
+let num=9;
+
+if (num%2==0)
+{
+    console.log("No is even")
+}
+else
+{
+    console.log("no. is odd")
+}

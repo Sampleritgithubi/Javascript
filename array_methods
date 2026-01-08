@@ -1,0 +1,83 @@
+//Types of array methods- these are types of methods
+let fruits=["apple","mango","banana","pinepapple"];
+
+//to string() . & join() - 
+console.log(fruits.toString());
+
+console.log(fruits.join("*"));
+
+//pop()-it will removed last elements and returns last element
+fruits=["banana","orange","apple","mango"];
+
+
+console.log(fruits.pop());
+
+console.log(fruits);
+
+
+//push()-method- adds a new element at the end of the array.It will also return length of array
+fruits=["apple","mango","banana","pinepapple"];
+
+fruits.push("kiwi");
+
+console.log(fruits.push("kwiw"));
+console.log(fruits);
+
+//shift()- method, it will remove 1st element and move all other element to lower index
+let fruitss=["apple","mango","banana","pinepapple"];
+
+console.log(fruitss.shift());
+console.log(fruitss);
+
+//unshift()-method -it will add elements to array and move other element to higher index
+let fruit2=["apple","mango","banana","pinepapple"];
+console.log(fruit2.unshift("lemon"));
+console.log(fruit2);
+
+//deleting elements from array
+fruit3=["apple","mango","banana","pinepapple"];
+//delete.fruit3[1];
+console.log(fruit3);
+
+
+//concact()- joining/merging 2 or more array's
+let arr1=[10,20];
+let arr2=["a","b","c"];
+
+console.log(arr1.concat(arr2));
+
+//merge 3 arrays
+let arr3=["x","y","z"];
+console.log(arr1.concat(arr2,arr3));
+
+
+
+//slice()-method - slices out a piece from source array and create a new array,no indexing logic
+fruits4=["apple","mango","banana","pinepapple"];
+
+console.log(fruits4.slice(1));
+
+console.log(fruits4.slice(2));
+
+
+//sort()-method it will sort the array in alphabet and numbers
+let fruits5=["apple","mango","banana","pinepapple"];
+
+console.log(fruits5.sort());
+
+//sort by numbers
+let nums=[100,200,400,800,450];
+
+console.log(nums.sort());
+
+
+//reverse()- it will reverse the array
+let fruits6=["apple","mango","banana","pinepapple"];
+//normal string
+console.log(fruits6)
+
+//reverse the string
+fruits6.reverse()
+console.log(fruits6);
+
+

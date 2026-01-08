@@ -1,0 +1,51 @@
+//while loop demo
+//looping statments
+/* there are 5 looping statements we wil cover 3 for now
+1) while loop
+2) Do while loop
+3) for loop
+4) for in loop
+5) for of loop
+*/
+//while lop demo
+let i=1;
+
+while (i<=10)
+{
+    console.log(i)
+    i++;
+}
+
+
+//while loop demo 2 find even numbers
+
+let j=2;
+
+while (j<=10)
+{
+    console.log(j)
+    j=j+2;
+}
+
+//decending order
+
+
+//while loop odd numbers
+let k = 10;
+
+while (k>0)
+{
+    console.log(k);
+    k--;
+}
+
+
+// Initialize a variable to start from 1 (the first odd number)
+let number = 1;
+
+// While loop to print odd numbers less than 20
+while (number < 20) {
+    console.log(number);
+    number += 2;  // Increment by 2 to get the next odd number
+}
+

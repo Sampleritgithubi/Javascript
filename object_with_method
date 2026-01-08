@@ -1,0 +1,28 @@
+
+//object with methods
+
+//demo-2
+
+let employee=
+{
+  empname:"scot",
+  empid:"1023",
+  job:"engineer",
+  bassal:"50000",
+  //method when it is in object 
+  //function inside object is called method
+  //10% of salary is bonus
+  bonus: function()
+  {
+    //keyword is this
+    return((this.bassal*10)/100);
+
+  }
+};
+//object created must close with semi colon
+
+//access the property
+console.log(employee["empname"]);
+
+// access the method from object
+console.log(employee.bonus());

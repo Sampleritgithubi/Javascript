@@ -1,0 +1,16 @@
+//demo2
+
+//function will return the value
+//use return keyword
+function add(a,b)
+{
+    return (a+b);
+}
+
+//take one variable and name it  res=result
+let res=add(10,20);
+
+console.log(res);
+
+
+

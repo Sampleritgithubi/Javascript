@@ -1,0 +1,50 @@
+
+//arrays are used to save multiple values in single varible
+//value can be any types
+
+//demo-1 . cars
+
+let cars=["bmw","vovle","petrol"]
+
+
+///or/// we can also write in the below way
+
+//let cars=new Array["bmw","volvo","petrol"]
+
+console.log(cars);
+
+
+//accessing a specific value from the arrays using indexing method
+console.log(cars[2]);
+
+
+//update one of the value of element 
+cars[0]="ferreri";
+
+//print and verify the values
+console.log(cars);
+
+//demo-2
+//objects in array
+//arrays are defined objects in array
+
+//object-1
+let person1={
+    name:"abhay",
+    age:30,
+};
+
+//object2
+let person2={
+    name:"uday",
+    age:43,
+};
+
+console.log(person1,person2);
+
+//retrive a specific value form array
+//then we have to store it in variable
+let myarrays=[person1,person2];
+console.log(myarrays[1]);
+
+

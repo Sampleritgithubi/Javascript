@@ -1,0 +1,9 @@
+//demo-4
+//return the value
+function greeting()
+{
+    return("good morning")
+}
+//save it a variable
+let msg=greeting()
+console.log(greeting())
